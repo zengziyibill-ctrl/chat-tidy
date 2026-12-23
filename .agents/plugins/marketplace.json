@@ -1,0 +1,12 @@
+{
+  "name": "chat-tidy",
+  "interface": { "displayName": "Chat Tidy" },
+  "plugins": [
+    {
+      "name": "chat-tidy",
+      "source": { "source": "local", "path": "./plugins/chat-tidy" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

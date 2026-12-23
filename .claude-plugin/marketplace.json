@@ -1,0 +1,13 @@
+{
+  "name": "chat-tidy",
+  "description": "整理 Claude Code 和 Codex 的旧对话：先看建议，确认后归档，可整批恢复。",
+  "owner": { "name": "chat-tidy contributors" },
+  "plugins": [
+    {
+      "name": "chat-tidy",
+      "version": "0.1.0",
+      "description": "先看归档建议，确认后归档，可按批次恢复。",
+      "source": "./plugins/chat-tidy"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "chat-tidy",
+  "version": "0.1.0",
+  "author": { "name": "chat-tidy contributors" },
+  "description": "为本机 Codex 对话提供归档建议，确认后执行并支持按批次恢复。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chat Tidy",
+    "shortDescription": "查看旧对话归档建议，确认后归档，按批次恢复。"
+  }
+}

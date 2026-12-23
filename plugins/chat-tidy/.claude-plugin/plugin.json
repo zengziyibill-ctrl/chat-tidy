@@ -1,0 +1,6 @@
+{
+  "name": "chat-tidy",
+  "version": "0.1.0",
+  "author": { "name": "chat-tidy contributors" },
+  "description": "为本机对话提供归档建议，确认后执行并支持按批次恢复。"
+}
