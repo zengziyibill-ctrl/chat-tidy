@@ -23,7 +23,7 @@
 
 ## 安装与卸载
 
-已在 Windows 11 上用本地目录安装验证（Codex CLI 0.180.0-alpha.5、Claude Code 2.1.355），从 GitHub 安装尚未验证。若版本不支持某个子命令，请查本机插件帮助。
+已在 Windows 11 上验证从 GitHub 安装（Codex CLI 0.180.0-alpha.5、Claude Code 2.1.355）。若版本不支持某个子命令，请查本机插件帮助。
 
 **Claude Code** 在客户端内依次输入
 
